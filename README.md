@@ -1,27 +1,29 @@
-# package_name
+# amazonia-images
 
-Description. 
-The package package_name is used to:
-	- 
-	-
+Description.  
+The package amazonia-images is used to:
+	- Apply grayscale filter to images
+	- Invert colors of images
 
 ## Installation
 
-Use the package manager [pip](https://pip.pypa.io/en/stable/) to install package_name
+Use the package manager [pip](https://pip.pypa.io/en/stable/) to install amazonia-images
 
 ```bash
-pip install package_name
-```
+pip install amazonia-images
 
-## Usage
+Usage
+from amazonia_images import filters
 
-```python
-from package_name import file1_name
-file1_name.my_function()
-```
+print(filters.hello())
+filters.to_grayscale("entrada.jpg", "saida_gray.jpg")
+filters.invert_colors("entrada.jpg", "saida_invert.jpg")
 
-## Author
-My_name
+Author
 
-## License
-[MIT](https://choosealicense.com/licenses/mit/)
+Ariana
+
+License
+
+MIT
+
